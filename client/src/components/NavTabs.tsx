@@ -23,7 +23,7 @@ export default function NavTabs() {
             >
               Artikel
             </NavLink>
-            <NavLink
+            {/* <NavLink
               to="/about"
               className={({ isActive }) =>
                 `${linkBase} ${
@@ -34,7 +34,7 @@ export default function NavTabs() {
               }
             >
               About
-            </NavLink>
+            </NavLink> */}
           </nav>
         </div>
       </div>

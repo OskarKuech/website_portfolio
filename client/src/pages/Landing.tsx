@@ -25,10 +25,10 @@ export default function Landing() {
     setLoading(true);
     setError(null);
     fetchArticles({ category, tag, publication })
-      .then(setArticles)
+      .then((data) => setArticles(data.filter((article) => article.published === true)))
       .catch(() => setError("Couldn't load articles. Check that the server is running."))
       .finally(() => setLoading(false));
-  }, [category, tag, publication]);
+}, [category, tag, publication]);
 
   useEffect(() => {
     loadArticles();

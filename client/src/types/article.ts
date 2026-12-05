@@ -8,6 +8,7 @@ export interface Article {
   category: string;
   tag: string;
   url: string;
+  published?: boolean;
 }
 
 export interface FilterOptions {
